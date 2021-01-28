@@ -1,4 +1,4 @@
-# 1. problem definition__
+# 1. Problem definition
 ## Need statement
 Playisto coaching center has got lot of students this year, which has become a problem for the coachers to teach everyone individually .
 So, they are in need of a affordable automatic table tennis ball launching machine to launch the balls to the players in order to make their work easy and help players learn the game faster in less amount of time  
