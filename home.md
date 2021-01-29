@@ -13,7 +13,7 @@ So, they are in need of a affordable automatic table tennis ball launching machi
 |5|should the machine be portable or fixed |the machine should be portable |objective|
 |6|should the machine be battery based or electricity based or both |machine should have both the availability |objective|
 |7|Materials to be used |light weight, waterproof ,durable ,non-rusting |objective|
-## 1.2 identifying client's objectives
+## 1.2 Identifying client's objectives
 |Sl.no|Objectives|
 |-----|----------|
 |1|The machine should launch the ball automatically without any mistakes|
